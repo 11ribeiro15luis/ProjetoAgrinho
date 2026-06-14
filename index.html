@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Agro Sustentável - Dicas de preservação ambiental e agricultura consciente.">
+    <meta name="keywords" content="agrinho, agro sustentável, agricultura consciente, preservação ambiental">
+    <meta name="author" content="Projeto Agrinho">
+    <meta name="theme-color" content="#2d6a2d">
+    <meta property="og:title" content="Agro Sustentável - Agricultura Consciente">
+    <meta property="og:description" content="Dicas de preservação ambiental e agricultura consciente para um futuro sustentável.">
+    <meta property="og:type" content="website">
+    <title>Agro Sustentável 🌱 | Agricultura Consciente</title>
+
+    <!-- CSS externo (mesma pasta) -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Favicon simples -->
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌱</text></svg>">
+</head>
+<body>
+    <!-- Cabeçalho -->
+    <header class="cabecalho" id="topo">
+        <div class="container cabecalho__container">
+            <a href="#inicio" class="cabecalho__logo" aria-label="Agro Sustentável - Início">
+                <span class="cabecalho__icone-logo">🌱</span>
+                <span class="cabecalho__texto-logo">Agro<span>Sustentável</span></span>
+            </a>
+
+            <nav class="navegacao" id="navegacao" aria-label="Navegação principal">
+                <button class="navegacao__toggle" id="btn-menu" aria-expanded="false" aria-controls="menu-lista" aria-label="Abrir menu">
+                    <span class="navegacao__hamburger"></span>
+                </button>
+                <ul class="navegacao__lista" id="menu-lista">
+                    <li><a href="#inicio" class="navegacao__link navegacao__link--ativo">Início</a></li>
+                    <li><a href="#dicas" class="navegacao__link">Dicas</a></li>
+                    <li><a href="#praticas" class="navegacao__link">Práticas</a></li>
+                    <li><a href="#contato" class="navegacao__link">Contato</a></li>
+                </ul>
+            </nav>
+
+            <button class="btn-tema" id="btn-tema" aria-label="Alternar tema claro/escuro" title="Alternar tema">
+                <span class="btn-tema__icone">🌙</span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Conteúdo principal -->
+    <main>
+        <!-- Hero -->
+        <section class="hero" id="inicio">
+            <div class="hero__overlay"></div>
+            <div class="container hero__conteudo">
+                <span class="hero__badge">🌍 Projeto Agrinho</span>
+                <h1 class="hero__titulo">Cultivando o Futuro com <span class="destaque-verde">Consciência</span></h1>
+                <p class="hero__subtitulo">
+                    Descubra como a agricultura sustentável pode alimentar o mundo preservando nossos recursos naturais para as próximas gerações.
+                </p>
+                <div class="hero__botoes">
+                    <a href="#dicas" class="btn btn--primario">Ver Dicas Sustentáveis</a>
+                    <a href="#contato" class="btn btn--secundario">Fale Conosco</a>
+                </div>
+                <div class="hero__stats">
+                    <div class="hero__stat"><span class="hero__stat-numero" data-contador="30">0</span><span class="hero__stat-rotulo">Dicas Práticas</span></div>
+                    <div class="hero__stat"><span class="hero__stat-numero" data-contador="100">0</span><span class="hero__stat-rotulo">% Sustentável</span></div>
+                    <div class="hero__stat"><span class="hero__stat-numero" data-contador="2030">0</span><span class="hero__stat-rotulo">Meta Agenda</span></div>
+                </div>
+            </div>
+            <a href="#dicas" class="hero__scroll-indicator" aria-label="Rolar para dicas">↓</a>
+        </section>
+
+        <!-- Dicas -->
+        <section class="dicas" id="dicas">
+            <div class="container">
+                <div class="secao__cabecalho">
+                    <span class="secao__badge">💡 Conhecimento</span>
+                    <h2 class="secao__titulo">Dicas de Preservação Ambiental</h2>
+                    <p class="secao__descricao">Pequenas mudanças no dia a dia do campo e da cidade fazem grande diferença para o meio ambiente.</p>
+                </div>
+
+                <div class="dicas__filtros">
+                    <button class="dicas__filtro-btn dicas__filtro-btn--ativo" data-filtro="todas">Todas</button>
+                    <button class="dicas__filtro-btn" data-filtro="agua">💧 Água</button>
+                    <button class="dicas__filtro-btn" data-filtro="solo">🌍 Solo</button>
+                    <button class="dicas__filtro-btn" data-filtro="energia">⚡ Energia</button>
+                    <button class="dicas__filtro-btn" data-filtro="biodiversidade">🐝 Biodiversidade</button>
+                </div>
+
+                <div class="dicas__grade" id="grade-dicas">
+                    <!-- Cards (exemplos) -->
+                    <article class="card-dica" data-categoria="agua">
+                        <div class="card-dica__imagem card-dica__imagem--agua"><span class="card-dica__emoji">💧</span></div>
+                        <div class="card-dica__corpo">
+                            <span class="card-dica__categoria">Água</span>
+                            <h3 class="card-dica__titulo">Irrigação por Gotejamento</h3>
+                            <p class="card-dica__texto">Reduza o consumo de água em até 60% utilizando sistemas de irrigação por gotejamento.</p>
+                            <button class="card-dica__btn" data-dica="irrigacao">Saiba mais →</button>
+                        </div>
+                    </article>
+                    <article class="card-dica" data-categoria="solo">
+                        <div class="card-dica__imagem card-dica__imagem--solo"><span class="card-dica__emoji">🌍</span></div>
+                        <div class="card-dica__corpo">
+                            <span class="card-dica__categoria">Solo</span>
+                            <h3 class="card-dica__titulo">Compostagem Natural</h3>
+                            <p class="card-dica__texto">Transforme resíduos orgânicos em adubo rico em nutrientes.</p>
+                            <button class="card-dica__btn" data-dica="compostagem">Saiba mais →</button>
+                        </div>
+                    </article>
+                    <article class="card-dica" data-categoria="energia">
+                        <div class="card-dica__imagem card-dica__imagem--energia"><span class="card-dica__emoji">⚡</span></div>
+                        <div class="card-dica__corpo">
+                            <span class="card-dica__categoria">Energia</span>
+                            <h3 class="card-dica__titulo">Energia Solar no Campo</h3>
+                            <p class="card-dica__texto">Instale painéis solares para bombear água e alimentar equipamentos.</p>
+                            <button class="card-dica__btn" data-dica="solar">Saiba mais →</button>
+                        </div>
+                    </article>
+                    <article class="card-dica" data-categoria="biodiversidade">
+                        <div class="card-dica__imagem card-dica__imagem--bio"><span class="card-dica__emoji">🐝</span></div>
+                        <div class="card-dica__corpo">
+                            <span class="card-dica__categoria">Biodiversidade</span>
+                            <h3 class="card-dica__titulo">Proteção dos Polinizadores</h3>
+                            <p class="card-dica__texto">Preserve abelhas e outros polinizadores evitando pesticidas nocivos.</p>
+                            <button class="card-dica__btn" data-dica="polinizadores">Saiba mais →</button>
+                        </div>
+                    </article>
+                    <article class="card-dica" data-categoria="agua">
+                        <div class="card-dica__imagem card-dica__imagem--agua"><span class="card-dica__emoji">🌧️</span></div>
+                        <div class="card-dica__corpo">
+                            <span class="card-dica__categoria">Água</span>
+                            <h3 class="card-dica__titulo">Captação de Água da Chuva</h3>
+                            <p class="card-dica__texto">Instale cisternas para coletar água da chuva e use para irrigação.</p>
+                            <button class="card-dica__btn" data-dica="chuva">Saiba mais →</button>
+                        </div>
+                    </article>
+                    <article class="card-dica" data-categoria="solo">
+                        <div class="card-dica__imagem card-dica__imagem--solo"><span class="card-dica__emoji">🌿</span></div>
+                        <div class="card-dica__corpo">
+                            <span class="card-dica__categoria">Solo</span>
+                            <h3 class="card-dica__titulo">Rotação de Culturas</h3>
+                            <p class="card-dica__texto">Alterne diferentes culturas na mesma área para manter os nutrientes do solo.</p>
+                            <button class="card-dica__btn" data-dica="rotacao">Saiba mais →</button>
+                        </div>
+                    </article>
+                </div>
+                <p class="dicas__sem-resultados" id="sem-resultados" hidden>Nenhuma dica encontrada para esta categoria.</p>
+            </div>
+        </section>
+
+        <!-- Práticas (Accordion) -->
+        <section class="praticas" id="praticas">
+            <div class="container">
+                <div class="secao__cabecalho">
+                    <span class="secao__badge">🚜 Boas Práticas</span>
+                    <h2 class="secao__titulo">Agricultura Consciente</h2>
+                    <p class="secao__descricao">Práticas que transformam o campo em um lugar mais produtivo e harmonioso com a natureza.</p>
+                </div>
+                <div class="accordion" id="accordion-praticas">
+                    <div class="accordion__item">
+                        <button class="accordion__cabecalho" aria-expanded="false"><span class="accordion__icone">🌾</span> Plantio Direto <span class="accordion__seta">▾</span></button>
+                        <div class="accordion__conteudo" hidden>
+                            <p><strong>O que é?</strong> Cultivo sem arar a terra, mantendo a cobertura vegetal.</p>
+                            <ul><li>Reduz erosão em até 90%</li><li>Mantém umidade</li><li>Sequestra carbono</li></ul>
+                        </div>
+                    </div>
+                    <div class="accordion__item">
+                        <button class="accordion__cabecalho" aria-expanded="false"><span class="accordion__icone">🐞</span> Controle Biológico de Pragas <span class="accordion__seta">▾</span></button>
+                        <div class="accordion__conteudo" hidden>
+                            <p><strong>O que é?</strong> Uso de predadores naturais em vez de agrotóxicos.</p>
+                            <ul><li>Joaninhas contra pulgões</li><li>Vespas parasitoides</li><li>Plantas repelentes</li></ul>
+                        </div>
+                    </div>
+                    <div class="accordion__item">
+                        <button class="accordion__cabecalho" aria-expanded="false"><span class="accordion__icone">🌳</span> Sistemas Agroflorestais (SAFs) <span class="accordion__seta">▾</span></button>
+                        <div class="accordion__conteudo" hidden>
+                            <p><strong>O que é?</strong> Combinação de culturas agrícolas com árvores nativas.</p>
+                            <ul><li>Produção diversificada</li><li>Corredores ecológicos</li><li>Maior resiliência</li></ul>
+                        </div>
+                    </div>
+                    <div class="accordion__item">
+                        <button class="accordion__cabecalho" aria-expanded="false"><span class="accordion__icone">💚</span> Certificação Orgânica <span class="accordion__seta">▾</span></button>
+                        <div class="accordion__conteudo" hidden>
+                            <p><strong>O que é?</strong> Garantia de cultivo sem agrotóxicos e com práticas sustentáveis.</p>
+                            <ul><li>Período de conversão</li><li>Registro de práticas</li><li>Auditoria anual</li></ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Newsletter -->
+        <section class="newsletter" id="newsletter">
+            <div class="container newsletter__container">
+                <div class="newsletter__info">
+                    <span class="newsletter__icone">📬</span>
+                    <h2 class="newsletter__titulo">Receba Dicas no seu E-mail</h2>
+                    <p class="newsletter__texto">Inscreva-se para receber novidades e dicas semanais sobre agricultura sustentável.</p>
+                </div>
+                <form class="newsletter__form" id="form-newsletter" novalidate>
+                    <div class="newsletter__campo">
+                        <input type="email" class="newsletter__input" id="email-newsletter" placeholder="seu@email.com" required aria-label="Seu e-mail">
+                        <span class="newsletter__erro" id="erro-newsletter" hidden>Digite um e-mail válido.</span>
+                    </div>
+                    <button type="submit" class="btn btn--primario newsletter__btn">Inscrever-se Gratuitamente</button>
+                </form>
+                <p class="newsletter__sucesso" id="sucesso-newsletter" hidden>✅ Inscrição realizada com sucesso!</p>
+            </div>
+        </section>
+
+        <!-- Contato -->
+        <section class="contato" id="contato">
+            <div class="container">
+                <div class="secao__cabecalho">
+                    <span class="secao__badge">📩 Fale Conosco</span>
+                    <h2 class="secao__titulo">Entre em Contato</h2>
+                    <p class="secao__descricao">Tem dúvidas ou quer compartilhar sua experiência? Escreva para nós!</p>
+                </div>
+                <div class="contato__grid">
+                    <aside class="contato__info">
+                        <div class="contato__item"><span class="contato__icone">📍</span><div><strong>Localização</strong><p>Brasil - Presente em todo o território nacional</p></div></div>
+                        <div class="contato__item"><span class="contato__icone">📧</span><div><strong>E-mail</strong><p>contato@agrosustentavel.org</p></div></div>
+                        <div class="contato__item"><span class="contato__icone">📞</span><div><strong>Telefone</strong><p>(42) 9 9999-0000</p></div></div>
+                        <div class="contato__redes">
+                            <strong>Siga-nos:</strong>
+                            <div class="contato__links">
+                                <a href="#" class="contato__rede" aria-label="Instagram">📷</a>
+                                <a href="#" class="contato__rede" aria-label="Facebook">📘</a>
+                                <a href="#" class="contato__rede" aria-label="YouTube">▶️</a>
+                                <a href="#" class="contato__rede" aria-label="WhatsApp">💬</a>
+                            </div>
+                        </div>
+                    </aside>
+                    <form class="formulario" id="form-contato" novalidate>
+                        <div class="formulario__grupo">
+                            <label for="nome" class="formulario__label">Nome completo *</label>
+                            <input type="text" id="nome" class="formulario__input" placeholder="Seu nome" required minlength="3">
+                            <span class="formulario__erro" id="erro-nome" hidden>O nome deve ter pelo menos 3 caracteres.</span>
+                        </div>
+                        <div class="formulario__grupo">
+                            <label for="email" class="formulario__label">E-mail *</label>
+                            <input type="email" id="email" class="formulario__input" placeholder="seu@email.com" required>
+                            <span class="formulario__erro" id="erro-email" hidden>Digite um e-mail válido.</span>
+                        </div>
+                        <div class="formulario__grupo">
+                            <label for="assunto" class="formulario__label">Assunto *</label>
+                            <select id="assunto" class="formulario__input formulario__select" required>
+                                <option value="">Selecione um assunto...</option>
+                                <option value="duvida">Dúvida sobre práticas sustentáveis</option>
+                                <option value="sugestao">Sugestão de conteúdo</option>
+                                <option value="parceria">Proposta de parceria</option>
+                                <option value="outro">Outro assunto</option>
+                            </select>
+                            <span class="formulario__erro" id="erro-assunto" hidden>Selecione um assunto.</span>
+                        </div>
+                        <div class="formulario__grupo">
+                            <label for="mensagem" class="formulario__label">Mensagem *</label>
+                            <textarea id="mensagem" class="formulario__input formulario__textarea" placeholder="Escreva sua mensagem aqui..." rows="5" required minlength="10"></textarea>
+                            <span class="formulario__erro" id="erro-mensagem" hidden>A mensagem deve ter pelo menos 10 caracteres.</span>
+                            <span class="formulario__contador" id="contador-mensagem">0 / 500</span>
+                        </div>
+                        <div class="formulario__grupo formulario__grupo--checkbox">
+                            <input type="checkbox" id="termos" required>
+                            <label for="termos">Concordo em receber comunicações sobre sustentabilidade *</label>
+                            <span class="formulario__erro" id="erro-termos" hidden>Você precisa concordar com os termos.</span>
+                        </div>
+                        <button type="submit" class="btn btn--primario formulario__btn">✉️ Enviar Mensagem</button>
+                        <p class="formulario__sucesso" id="sucesso-contato" hidden>🎉 Mensagem enviada com sucesso!</p>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Rodapé -->
+    <footer class="rodape">
+        <div class="container rodape__container">
+            <div class="rodape__coluna">
+                <a href="#inicio" class="rodape__logo">🌱 Agro<span>Sustentável</span></a>
+                <p class="rodape__descricao">Promovendo a agricultura consciente e a preservação ambiental para um futuro mais verde.</p>
+            </div>
+            <div class="rodape__coluna">
+                <h4 class="rodape__titulo-coluna">Links Rápidos</h4>
+                <ul class="rodape__links">
+                    <li><a href="#inicio">Início</a></li><li><a href="#dicas">Dicas</a></li><li><a href="#praticas">Práticas</a></li><li><a href="#contato">Contato</a></li>
+                </ul>
+            </div>
+            <div class="rodape__coluna">
+                <h4 class="rodape__titulo-coluna">Tags</h4>
+                <div class="rodape__tags">
+                    <span class="rodape__tag">#agrinho</span> <span class="rodape__tag">#sustentabilidade</span> <span class="rodape__tag">#agricultura</span> <span class="rodape__tag">#meioambiente</span> <span class="rodape__tag">#preservação</span> <span class="rodape__tag">#agroecologia</span>
+                </div>
+            </div>
+        </div>
+        <div class="rodape__barra">
+            <div class="container">
+                <p>&copy; 2026 Agro Sustentável — Projeto <strong>Agrinho</strong>. Todos os direitos reservados.</p>
+                <p>Desenvolvido com 💚 para um planeta melhor.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Botão Voltar ao Topo -->
+    <button class="btn-topo" id="btn-topo" aria-label="Voltar ao topo">↑</button>
+
+    <!-- Modal -->
+    <dialog class="modal" id="modal-dica">
+        <div class="modal__conteudo">
+            <button class="modal__fechar" id="fechar-modal" aria-label="Fechar">&times;</button>
+            <span class="modal__emoji" id="modal-emoji">💡</span>
+            <h3 class="modal__titulo" id="modal-titulo">Título</h3>
+            <div class="modal__corpo" id="modal-corpo"><p>Conteúdo detalhado.</p></div>
+            <button class="btn btn--primario modal__btn-fechar" id="btn-fechar-modal">Entendi!</button>
+        </div>
+    </dialog>
+
+    <!-- JavaScript externo (mesma pasta) -->
+    <script src="script.js"></script>
+</body>
+</html>
