@@ -1,16 +1,3 @@
-
----
-
-## 🚀 Como Executar
-
-1.  **Clone ou baixe** este repositório.
-2.  Abra o arquivo `index.html` em qualquer navegador web.
-3.  Pronto! O site estará funcionando localmente.
-
-**Não é necessário instalar nada** — é um projeto puramente HTML, CSS e JavaScript.
-
----
-
 ## ✅ Funcionalidades Implementadas
 
 | Funcionalidade               | Descrição                                                                 |
@@ -38,22 +25,8 @@
 
 ---
 
-## 📝 Rubricas Atendidas
-
-✔️ HTML organizado e semântico  
-✔️ Layout responsivo simples  
-✔️ JavaScript em botões, formulários e interações  
-✔️ README com documentação  
-✔️ Organização das pastas (`css/`, `js/`, `img/`)  
-✔️ Tag **agrinho** presente no `<meta>`, no rodapé e no README  
-✔️ Projeto funcional, coerente com o tema e criativo  
-
----
-
 ## 🌍 Sobre o Projeto Agrinho
 
 O **Agrinho** é um programa educacional que promove a conscientização sobre sustentabilidade, meio ambiente e cidadania. Este site foi criado como uma ferramenta digital para compartilhar dicas práticas de preservação ambiental e agricultura consciente, alinhadas aos valores do programa.
 
 ---
-
-**Desenvolvido com 💚 para um futuro mais sustentável.**
